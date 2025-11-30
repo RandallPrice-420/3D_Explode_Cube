@@ -1,0 +1,74 @@
+Balls
+	-6.97		0		9.84
+
+
+
+Ball #:
+    [SerializeField] private Vector3 _ballStartPosition_1  = new Vector3(8.24f,        0.5f, -8.948873f);
+
+    [SerializeField] private Vector3 _ballStartPosition_2  = new Vector3(7.373873f, 0.5f, -9.448697f);
+    [SerializeField] private Vector3 _ballStartPosition_3  = new Vector3(8.24f,        0.5f, -9.955828);
+
+    [SerializeField] private Vector3 _ballStartPosition_4  = new Vector3(6.463378f, 0.5f, -9.948691f);
+    [SerializeField] private Vector3 _ballStartPosition_5  = new Vector3(7.346759f, 0.5f, -10.45447f);
+    [SerializeField] private Vector3 _ballStartPosition_6  = new Vector3(8.24f,        0.5f, -10.9883f);
+
+
+
+
+    public Vector3 Ball_7  = new Vector3(-0.f, 1.0f, -2.038f);
+    public Vector3 Ball_8  = new Vector3(-1.f, 1.0f, -2.555f);
+    public Vector3 Ball_9  = new Vector3(-0.f, 1.0f, -3.043f);
+    public Vector3 Ball_10 = new Vector3(-2.f, 1.0f, -3.044f);
+
+    public Vector3 Ball_11 = new Vector3(-1.382f, 1.0f, -3.541f);
+    public Vector3 Ball_12 = new Vector3(-0.504f, 1.0f, -4.022f);
+    public Vector3 Ball_13 = new Vector3(-0.504f, 1.0f, -4.022f);
+    public Vector3 Ball_14 = new Vector3(-0.504f, 1.0f, -4.022f);
+    public Vector3 Ball_15 = new Vector3(-0.504f, 1.0f, -4.022f);
+
+
+In Unity is it better to pass in Rigidbody in a public property or use GetComponent<Rigdbody>
+
+
+
+FULL 3D ENEMY AI in 6 MINUTES! || Unity Tutorial
+https://www.youtube.com/watch?v=UjkSFoLxesw
+
+
+Awesome Third Person Shooter Controller! (Unity Tutorial)
+https://www.youtube.com/watch?v=FbM4CkqtOuA&t=116s
+
+Position:
+----------
+Cue		1		0.16			0
+1		9.556004	-0.08399963	0
+2		9.947001	-0.084		0.281
+3		10.375	0			0.551
+4		10.79		0			-0.8309995
+5		10.79		0			-0.2509995
+6		10.83		0			0.28
+7		11.231	0			-1.121
+8		10.375	0			0
+9		10.375	0			-0.563
+10		11.231	0			1.119
+11		9.947001	-0.08399963	-0.287
+12		11.231	0			0.5590003
+13		10.79		0			0.847
+14		11.231	0			0
+15		11.231	0			-0.561
+
+Rotation:
+----------
+Cue		0		0			0
+1-15		0		-180			0
+
+Scale:
+------
+Cue		0.45		0.45			0.45
+1-15		0.35		0.35			0.35
+
+
+3D Asteroids game in Unity 2022.3.35f1
+First working version.
+Added random explosions.
